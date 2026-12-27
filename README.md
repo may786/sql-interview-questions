@@ -19,3 +19,15 @@ Read the exercise comments in solutions.sql, try solving them independently, the
 | Recursive CTE | 20 |
 
 The queries use SQLite syntax; date formatting and some aggregate conventions may differ in MySQL and PostgreSQL. AI-assisted original coding practice.
+
+## Continuous integration
+
+[![CI](https://github.com/may786/sql-interview-questions/actions/workflows/ci.yml/badge.svg)](https://github.com/may786/sql-interview-questions/actions/workflows/ci.yml)
+
+The GitHub Actions workflow is configured for pushes, pull requests and manual runs. To reproduce the automated verification locally after satisfying the setup prerequisites:
+
+```sh
+python -m unittest discover -s tests -v
+```
+
+A configured workflow is not evidence that a run succeeded; check the Actions tab for the latest result. This repository is a portfolio demonstration, not a production deployment.
